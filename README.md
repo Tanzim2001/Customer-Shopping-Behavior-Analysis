@@ -106,5 +106,6 @@ Python, pandas, Jupyter Notebook, SQLAlchemy, PostgreSQL 17, pgAdmin 4, Power BI
 - Project structure and business questions followed the tutorial **"COMPLETE Data Analytics Portfolio Project in 6 EASY Steps | Python + SQL + Power BI"** by Amlan Mohanty on YouTube. *(Edit this line to describe what you changed or added yourself.)*
 
 ## Author
-
-*(Your name, LinkedIn and email.)*
+Name: Tanzim Alam
+Email: tanzimalam2001@gmail.com
+LinkedIn:https://www.linkedin.com/in/tanzim-alam-41070723b/
