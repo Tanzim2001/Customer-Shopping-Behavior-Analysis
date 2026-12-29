@@ -2,7 +2,7 @@
 
 An end-to-end data analytics project: clean a retail customer dataset with **Python**, answer business questions with **PostgreSQL**, and present the results in a **Power BI** dashboard.
 
-<img width="1599" height="850" alt="image" src="https://github.com/user-attachments/assets/cbb5b8d2-dd02-4344-ac49-4301510d0a69" />
+<img width="1405" height="848" alt="image" src="https://github.com/user-attachments/assets/f19e8f3c-868c-4b8d-b876-07ecfc172bb7" />
 
 ## Project overview
 
